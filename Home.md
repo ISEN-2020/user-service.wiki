@@ -1,7 +1,7 @@
 # User Management Feature
 
 ## Table of Contents
-- [Se Familiariser avec le Kit de Développement](#se-familiariser-avec-le-kit-de-développement)
+- [Getting Familiar with the Development Kit](#se-familiariser-avec-le-kit-de-développement)
 - [Key Functionalities](#key-functionalities)
 - [Benefits](#benefits)
 - [Implementation](#implementation)
