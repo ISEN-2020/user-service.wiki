@@ -1,5 +1,13 @@
 # User Management Feature
 
+## Table of Contents
+- [Se Familiariser avec le Kit de Développement](#se-familiariser-avec-le-kit-de-développement)
+- [Key Functionalities](#key-functionalities)
+- [Benefits](#benefits)
+- [Implementation](#implementation)
+- [Best Practices](#best-practices)
+- [Get Started](#get-started)
+
 The **User Management** feature is a crucial component of our application, designed to handle user accounts, permissions, and authentication. It plays a pivotal role in providing a secure and user-friendly experience for both administrators and end-users.
 
 ## Key Functionalities
