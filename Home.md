@@ -1,7 +1,7 @@
 # User Management Feature
 
 ## Table of Contents
-- [Getting Familiar with the Development Kit](https://github.com/Akmot9/Tuto_github_action/wiki/Couverture-de-code-avec-Tarpaulin)
+- [Getting Familiar with the Development Kit](https://github.com/ISEN-2020/user-service/wiki/Getting-Familiar-with-the-Development-Kit)
 - [Key Functionalities](#key-functionalities)
 - [Benefits](#benefits)
 - [Implementation](#implementation)
