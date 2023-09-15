@@ -2,6 +2,7 @@
 
 ## Table of Contents
 - [Getting Familiar with the Development Kit](https://github.com/ISEN-2020/user-service/wiki/Getting-Familiar-with-the-Development-Kit)
+- [Micro-services architecture](https://github.com/ISEN-2020/user-service/wiki/Microservices-architecture)
 - [Key Functionalities](#key-functionalities)
 - [Benefits](#benefits)
 - [Implementation](#implementation)
